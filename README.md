@@ -298,12 +298,13 @@ This project is proprietary and confidential.
 
 ## 👥 Team
 
-- **Sushant Fokmare** - Lead Developer - [@sushantfokmare](https://github.com/sushantfokmare)
+- **Akhilesh Khose** - Lead Developer - [@AkhileshKhose](https://github.com/AKHILESHKHOSE)
+- **Sushant Fokmare** - Lead Developer - [@SushantFokmare](https://github.com/sushantfokmare)
 
 ## 📞 Support
 
 - 📧 Email: support@fashionai.com
-- 🐛 [Report Issues](https://github.com/sushantfokmare/FashionAI/issues)
+- 🐛 [Report Issues](https://github.com/AKHILESHKHOSE/FashionAI/issues)
 - 💬 [Discussions](https://github.com/sushantfokmare/FashionAI/discussions)
 - 📖 [Documentation](docs/)
 
@@ -322,11 +323,13 @@ This project is licensed under the MIT License.
 
 ## 👥 Team
 
+- **Akhilesh Khose** -[@AkhileshKhose](https://github.com/AKHILESHKHOSE)
+
 - **Sushant Fokmare** - [@sushantfokmare](https://github.com/sushantfokmare)
 
 ## 📞 Support
 
-- 🐛 [Report Issues](https://github.com/sushantfokmare/FashionAI/issues)
+- 🐛 [Report Issues](https://github.com/Akhilesh/FashionAI/issues)
 - 💬 [Discussions](https://github.com/sushantfokmare/FashionAI/discussions)
 
 ## 🙏 Acknowledgments
